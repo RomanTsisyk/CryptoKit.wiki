@@ -2,7 +2,7 @@
 
 ## **Contents**
 - [Home](https://github.com/RomanTsisyk/CryptoKit/wiki)
-- [01. AES Encryption and Decryption](https://github.com/RomanTsisyk/CryptoKit/wiki/01.-AES-Encryption-and-Decryption)
+- [01. AES Encryption and Decryption](https://github.com/RomanTsisyk/CryptoKit/wiki/01-AES-Encryption-and-Decryption)
 - [02. RSA Encryption and Decryption](https://github.com/RomanTsisyk/CryptoKit/wiki/02.-RSA-Encryption-and-Decryption)
 - [03. Digital Signatures](https://github.com/RomanTsisyk/CryptoKit/wiki/03.-Digital-Signatures)
 - [04. QR Code Integration](https://github.com/RomanTsisyk/CryptoKit/wiki/04.-QR-Code-Integration)
