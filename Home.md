@@ -19,3 +19,8 @@ Welcome to the **CryptoKit Wiki**, your ultimate guide to integrating and using 
 - ⚙️ **Error Handling**: Manage cryptographic errors gracefully.
 
 ---
+
+## **Structure** ✨
+
+![structure](https://github.com/user-attachments/assets/93c74707-3218-4aa8-b7fa-0f6c08e42853)
+
